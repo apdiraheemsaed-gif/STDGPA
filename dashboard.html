@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | STD_GPA</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='Stdgpa.css') }}">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+  <div class="dash-wrapper">
+    <div class="dash-top">
+      <h2>GPA Calculator</h2>
+      <a href="{{ url_for('logout') }}"><i class='bx bx-log-out'></i> Logout</a>
+    </div>
+
+    <label>Student Name:</label>
+    <input type="text" id="studentName" value="{{ username }}">
+
+    <label>Subject Name:</label>
+    <input type="text" id="subName" placeholder="">
+
+    <label>Marks:</label>
+    <input type="text" id="subMarks" placeholder="">
+
+    <label>Credit Hours:</label>
+    <input type="text" id="subCredit">
+
+    <div class="dash-btns">
+      <button id="addBtn" onclick="addSubject()">Add Subject</button>
+      <button id="calcBtn" onclick="calcCGPA()">Calculate GPA</button>
+      <button id="clearBtn" onclick="clearAll()">Clear All</button>
+    </div>
+
+    <div id="studentDisplay"></div>
+    <div id="result">Final GPA: 0.00</div>
+    <div id="status" style="color:#eee;">Status: N/A</div>
+
+    <table>
+      <tr>
+        <th>Subject</th>
+        <th>Marks</th>
+        <th>Grade</th>
+        <th>Credits</th>
+      </tr>
+      <tbody id="tableBody">
+      </tbody>
+    </table>
+  </div>
+
+  <script src="{{ url_for('static', filename='Stdgpacalculate.js') }}"></script>
+
+</body>
+</html>
