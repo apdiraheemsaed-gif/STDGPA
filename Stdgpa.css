@@ -1,0 +1,248 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  background-image: url("https://wallpaperaccess.com/full/3200212.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.wrapper {
+  width: 400px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(15px);
+  border-radius: 12px;
+  padding: 30px 40px;
+  color: white;
+}
+
+.wrapper h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.wrapper .input-box {
+  position: relative;
+  width: 100%;
+  height: 50px;
+  margin: 20px 0;
+}
+
+.input-box input {
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 40px;
+  font-size: 16px;
+  color: white;
+  padding: 0 45px 0 20px;
+}
+
+.input-box input::placeholder {
+  color: white;
+}
+
+.input-box i {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+}
+
+.wrapper .remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin: -10px 0 15px;
+}
+
+.remember-forgot label input {
+  margin-right: 4px;
+}
+
+.remember-forgot a {
+  color: white;
+  text-decoration: none;
+}
+
+.remember-forgot a:hover {
+  text-decoration: underline;
+}
+
+.wrapper .btn {
+  width: 100%;
+  height: 45px;
+  background: white;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.wrapper .btn:hover {
+  background: #eee;
+}
+
+.wrapper .register-link {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.register-link p a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-link p a:hover {
+  text-decoration: underline;
+}
+
+
+.flash-msg {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  text-align: center;
+}
+
+
+
+
+.dash-wrapper {
+  width: 480px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(15px);
+  border-radius: 12px;
+  padding: 25px 30px;
+  color: white;
+}
+
+.dash-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.dash-top h2 {
+  font-size: 20px;
+}
+
+.dash-top a {
+  color: white;
+  font-size: 14px;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  padding: 5px 12px;
+  border-radius: 30px;
+}
+
+.dash-top a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.dash-wrapper label {
+  font-size: 14px;
+  display: block;
+  margin-top: 8px;
+}
+
+.dash-wrapper input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  outline: none;
+}
+
+.dash-wrapper input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.dash-btns {
+  margin: 15px 0;
+}
+
+.dash-btns button {
+  padding: 8px 14px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  color: white;
+  font-size: 14px;
+}
+
+#addBtn {
+  background-color: #28a745;
+}
+
+#calcBtn {
+  background-color: #007bff;
+
+}
+
+#clearBtn {
+  background-color: #dc3545;
+}
+
+.dash-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin-top: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.dash-wrapper th, .dash-wrapper td {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 6px;
+  text-align: left;
+}
+
+#studentDisplay {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+#result {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+#status {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 3px;
+}
